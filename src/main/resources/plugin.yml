@@ -1,0 +1,10 @@
+name: FFARoles
+version: ${version}
+main: fr.ffaroles.FFARolesPlugin
+api-version: '1.21'
+description: Serveur FFA avec des roles et des pouvoirs en 3D
+commands:
+  role:
+    description: Choisir ou lister les roles
+    usage: /role <nom|list|off>
+    aliases: [roles]
